@@ -1,0 +1,77 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #080c17;
+    color: #f1f5f9;
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    touch-action: manipulation;
+  }
+
+  html[dir='rtl'],
+  html[dir='rtl'] body {
+    font-family: 'Cairo', 'DM Sans', system-ui, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: 'Oxanium', 'Cairo', system-ui, sans-serif;
+  letter-spacing: 0.015em;
+}
+
+html[dir='rtl'] .font-display {
+  font-family: 'Cairo', 'Oxanium', system-ui, sans-serif;
+  letter-spacing: 0;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.mt-surface {
+  background-color: rgba(11, 16, 30, 0.88);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.mt-surface-elevated {
+  background-color: rgba(14, 20, 38, 0.94);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+}
+
+.mt-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(96, 165, 250, 0.35) transparent;
+}
+
+.mt-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.mt-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.mt-scroll::-webkit-scrollbar-thumb {
+  background: rgba(96, 165, 250, 0.35);
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

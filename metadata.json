@@ -1,0 +1,6 @@
+{
+  "name": "MIND TRAP",
+  "description": "Nothing Is What It Seems — A 3D puzzle, optical illusion, and logic chamber game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
